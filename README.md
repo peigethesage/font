@@ -12,6 +12,6 @@ Format: .WOFF2<br>
 License: SIL Open Font License, Version 1.1
 <br>
 <h2>Credits</h2>
-Font converted to WOFF using <a href="https://nanofile.io/compress-fonts/">nanofile.io</a><br>
+Font converted to WOFF using <a href="https://cloudconvert.com/ttf-to-woff2">CloudConvert</a><br>
 Font downloaded from <a href="https://cjkfonts.io/blog/cjkfonts_allseto">cjkFonts.io</a><br>
 Font found on <a href="https://www.freechinesefont.com/cjkfonts-all-seto-font-download/">freechinesefont.com</a>
